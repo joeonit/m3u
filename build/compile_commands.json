@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_draw.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_draw.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_draw.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_draw.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_tables.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_tables.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_tables.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_tables.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_widgets.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_widgets.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_widgets.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_demo.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_demo.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/imgui_demo.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/imgui_demo.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/imgui_lib.dir/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.o -c /Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp",
+  "file": "/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/imgui_lib.dir/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -I/Users/youssef/cs/iptv/app/build/_deps/json-src/include -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/m3u_player.dir/src/main.cpp.o -c /Users/youssef/cs/iptv/app/src/main.cpp",
+  "file": "/Users/youssef/cs/iptv/app/src/main.cpp",
+  "output": "CMakeFiles/m3u_player.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -I/Users/youssef/cs/iptv/app/build/_deps/json-src/include -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/m3u_player.dir/src/m3u_parser.cpp.o -c /Users/youssef/cs/iptv/app/src/m3u_parser.cpp",
+  "file": "/Users/youssef/cs/iptv/app/src/m3u_parser.cpp",
+  "output": "CMakeFiles/m3u_player.dir/src/m3u_parser.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -I/Users/youssef/cs/iptv/app/build/_deps/json-src/include -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/m3u_player.dir/src/player.cpp.o -c /Users/youssef/cs/iptv/app/src/player.cpp",
+  "file": "/Users/youssef/cs/iptv/app/src/player.cpp",
+  "output": "CMakeFiles/m3u_player.dir/src/player.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -I/Users/youssef/cs/iptv/app/build/_deps/json-src/include -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/m3u_player.dir/src/xtream.cpp.o -c /Users/youssef/cs/iptv/app/src/xtream.cpp",
+  "file": "/Users/youssef/cs/iptv/app/src/xtream.cpp",
+  "output": "CMakeFiles/m3u_player.dir/src/xtream.cpp.o"
+},
+{
+  "directory": "/Users/youssef/cs/iptv/app/build",
+  "command": "/usr/bin/c++  -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src -I/Users/youssef/cs/iptv/app/build/_deps/imgui-src/backends -I/Users/youssef/cs/iptv/app/build/_deps/json-src/include -isystem /Users/youssef/radioconda/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/m3u_player.dir/src/http.cpp.o -c /Users/youssef/cs/iptv/app/src/http.cpp",
+  "file": "/Users/youssef/cs/iptv/app/src/http.cpp",
+  "output": "CMakeFiles/m3u_player.dir/src/http.cpp.o"
+}
+]

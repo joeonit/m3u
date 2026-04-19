@@ -1,0 +1,6 @@
+/Users/youssef/cs/iptv/app/build/CMakeFiles/imgui_lib.dir
+/Users/youssef/cs/iptv/app/build/CMakeFiles/m3u_player.dir
+/Users/youssef/cs/iptv/app/build/CMakeFiles/edit_cache.dir
+/Users/youssef/cs/iptv/app/build/CMakeFiles/rebuild_cache.dir
+/Users/youssef/cs/iptv/app/build/_deps/json-build/CMakeFiles/edit_cache.dir
+/Users/youssef/cs/iptv/app/build/_deps/json-build/CMakeFiles/rebuild_cache.dir

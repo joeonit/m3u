@@ -1,0 +1,14 @@
+# Target labels
+ json-populate
+# Source files and their labels
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/CMakeFiles/json-populate
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/CMakeFiles/json-populate.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/CMakeFiles/json-populate-complete.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-build.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-configure.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-download.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-install.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-mkdir.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-patch.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-test.rule
+/Users/youssef/cs/iptv/app/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-update.rule
